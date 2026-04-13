@@ -1,0 +1,74 @@
+:root {
+    --primary: #4a90e2;
+    --bg: #f0f4f8;
+    --card: #ffffff;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background: var(--bg);
+    margin: 0; padding: 20px;
+    display: flex; flex-direction: column; align-items: center;
+}
+
+/* 登录遮罩层 */
+#login-overlay {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0,0,0,0.7);
+    display: flex; justify-content: center; align-items: center;
+    z-index: 1000;
+}
+
+.main-container {
+    display: flex; gap: 20px; max-width: 1200px; width: 100%;
+}
+
+#canvas {
+    background: white; border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    cursor: crosshair; touch-action: none;
+}
+
+.sidebar { flex: 1; min-width: 350px; display: flex; flex-direction: column; gap: 15px; }
+
+.card {
+    background: var(--card); padding: 20px;
+    border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.toolbar {
+    display: flex; gap: 12px; align-items: center; margin-bottom: 15px;
+    width: 100%; background: white; padding: 12px 25px;
+    border-radius: 50px; box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    box-sizing: border-box;
+}
+
+.history-colors { display: flex; gap: 6px; margin-left: 15px; padding-left: 15px; border-left: 1px solid #ddd; }
+.color-swatch { width: 28px; height: 28px; border-radius: 6px; cursor: pointer; border: 1px solid #eee; transition: 0.1s; }
+.color-swatch:hover { transform: scale(1.1); }
+
+#chat-box {
+    height: 300px; overflow-y: auto; border-top: 1px solid #eee;
+    margin-top: 10px; padding-top: 10px; font-size: 14px; line-height: 1.6;
+}
+
+.sys-text { color: #f39c12; font-weight: bold; }
+
+#bank-preview {
+    max-height: 100px; overflow-y: auto; background: #f8f9fa;
+    padding: 10px; border-radius: 8px; font-size: 12px;
+    color: #7f8c8d; margin-top: 10px; display: none; border: 1px solid #eee;
+}
+
+#word-hint { font-size: 24px; font-weight: bold; margin-bottom: 15px; color: var(--primary); }
+
+button {
+    border: none; padding: 10px 18px; border-radius: 8px;
+    background: #f0f0f0; cursor: pointer; font-weight: 500; transition: 0.2s;
+}
+button:hover { background: #e0e0e0; }
+button.active-tool { background: var(--primary); color: white; }
+
+input[type="text"] {
+    padding: 10px; border: 1px solid #ddd; border-radius: 8px; outline: none;
+}
