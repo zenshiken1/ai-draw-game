@@ -32,7 +32,7 @@ Node.js、Socket.io、そして OpenAI API を活用した、リアルタイム�
 
 - **Backend:** Node.js, Express  
 - **Real-time:** Socket.io (WebSocket)  
-- **AI Engine:** OpenAI API (GPT-3.5/4)  
+- **AI Engine:** OpenAI API  
 - **Frontend:** HTML5 Canvas, CSS3, JavaScript (Vanilla JS)  
 - **Infrastructure:** Linux (Aliyun ECS), Nginx  
 
@@ -51,7 +51,7 @@ cd ai-draw-game
 npm install
 ```
 ### 3. 環境設定
-ルートディレクトリに .env ファイルを作成し、OpenAI の API キーを入力してください：
+ルートディレクトリに` .env `ファイルを作成し、OpenAI の API キーを入力してください：
 
 ```bash
 OPENAI_API_KEY=your_openai_api_key_here
